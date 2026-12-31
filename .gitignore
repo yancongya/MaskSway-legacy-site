@@ -1,0 +1,6 @@
+*.zip
+*.aex
+*.exe
+*.plugin
+.DS_Store
+node_modules/
